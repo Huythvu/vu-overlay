@@ -12,7 +12,16 @@ These links follow the newest published build. For an older version, use the ins
 2. Select **Run demo** to try a simulated reward grid. Check your trade league and shortcut in settings.
 3. Open Favours in windowed or borderless mode. Press **Ctrl + Shift + R** by default to scan once. Press again to dismiss. Rescan after rerolling.
 
-The shortcut captures the active window, even outside the game. Images stay on your computer. The app requests prices and icons from poe.ninja.
+The shortcut captures the active window, even outside the game. Images stay on your computer. The app requests PoE 2 prices from poe.ninja and icons from assets.poe.ninja and web.poecdn.com.
+
+## What can Vu identify?
+
+Vu checks 24 PoE 2 market categories, including Ritual rewards, currencies, Essences, Soul Cores, Runes, Fragments, Breach catalysts and unique items. The number of available categories appears in the app after refresh.
+
+- **?** means you should check the variant yourself. Uncut gems of different levels can share an icon.
+- **~** marks a reference price for a unique item. Rolls, sockets and corruption can change its value.
+- **ea** means the estimate is per item. Verify the stack count before buying.
+- Rare equipment with random modifiers has no automatic estimate.
 
 **Preview build.** Windows may warn about the unsigned installer. Live gameplay accuracy and Windows tray behavior still need verification. Check reward identities, quantities and Tribute costs in game. Unmarked items may be valuable.
 
