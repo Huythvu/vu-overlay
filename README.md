@@ -9,10 +9,23 @@ These links follow the newest published build. For an older version, use the ins
 ## Getting started
 
 1. Exit any running copy from the duck icon in the Windows notification area. Run the installer or extract the entire portable ZIP and open **Vu Overlay.exe**.
-2. Select **Run demo** to try a simulated reward grid. Check your trade league and shortcut in settings.
-3. Open Favours in windowed or borderless mode. Press **Ctrl + Shift + R** by default to scan once. Press again to dismiss. Rescan after rerolling.
+2. Select **Appearance → Run demo** to try a simulated reward grid. Check your trade league and shortcut in settings.
+3. Open Favours in windowed or borderless mode. Press **Ctrl + Shift + R** by default to scan once. Hover over a detected reward to clear the view. Press Esc or the shortcut again to dismiss. Rescan after rerolling.
 
 The shortcut captures the active window, even outside the game. Images stay on your computer. The app requests PoE 2 prices from poe.ninja and icons from assets.poe.ninja and web.poecdn.com.
+
+## Share a discovery
+
+After scanning, point at the reward and press **Ctrl + Shift + D**. Type the item name or paste copied item text, then select the correct market entry. **Save and share** makes it public without sign-in or review. **Save locally** keeps it on your PC. Dismiss and rescan to apply changes.
+
+- The [submission service](https://vu-ritual-library.glovedjive16.chatgpt.site/) accepts supported catalog IDs and visual fingerprints. No clipboard text, prices or screenshots are submitted. An hourly IP-derived key limits submissions.
+- Vu checks the live feed every five minutes and uses the [GitHub library](library/) as a backup. Use **Library → Sync now** for a manual refresh. Disable community matching in **Recognition** to use your own discoveries only.
+- **≈** marks a learned estimate. **D** marks deferred rewards. Community matches can be wrong. Shared artwork and conflicting identities still need verification.
+- Contributions are public, including in Git history. Forgetting a local record leaves shared copies intact. The repository owner can exclude an item by adding its `id:fp` string from [items.json](library/items.json) to [blocked.json](library/blocked.json), or exclude every match for that fingerprint by adding just the `fp` string. The block applies on the next successful sync after GitHub updates its cache.
+
+## Updates
+
+Exit v0.5 from the tray and install v0.6 manually. From v0.6 onward, **Update & Restart** checks the SHA-256 checksum against the same release commit before launching an update. Portable updates start a new copy beside the old folder. Use the new copy going forward. Preferences and discoveries stay in your Windows profile.
 
 ## What can Vu identify?
 
