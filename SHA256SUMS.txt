@@ -1,2 +1,2 @@
-5c6b026706b14a7664ac6ea61bd47fb85ee5a715aa960a02d0c3d245bcde5bf8  Vu-Overlay-Setup.exe
-54b401306763db4347ebae5f9b71bcff4fb62e760ad55bbee4e6e274595124f2  Vu-Overlay-Portable.zip
+1918b636109b8f937654e2dc4a240dbb1785a6ef2e0aded5b6b34eeac570441c  Vu-Overlay-Setup.exe
+eefd07a9cfcfe1ede6f1304bf7db7518e43169ff79555dd1868164a7b6528845  Vu-Overlay-Portable.zip
