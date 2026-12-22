@@ -24,13 +24,17 @@ Open **Mechanics → Abyss → Preview Abyss** for a simulated reveal. With thre
 
 Select **Mechanics → Expedition** to choose stack totals or unit prices and highlight the highest estimate. Use **Preview Expedition** to try the layout without opening the game. The preview uses simulated text positions.
 
-With Runeshape Combinations visible, use the same shortcut as Ritual. Windows OCR reads English reward text locally. Keep the title visible for best results. `?` indicates an uncertain match, and unreadable rows may be missed. Verify counts and levels. Press Esc or the shortcut to dismiss, then scan again after scrolling.
+With Runeshape Combinations visible, use the same shortcut as Ritual. Windows OCR reads English reward text locally. Keep the title visible for best results. `?` indicates an uncertain match, and unreadable rows may be missed. Verify counts and levels. Left-click outside the panel or on its close button to dismiss prices. Esc and the shortcut still work. Rescan after scrolling. If OCR misses the title, Vu checks for right-aligned stacks and retries unclear rows from the same capture.
 
 The [PathOfExpedition2 OCR examples](https://github.com/iulicafarafrica/PathOfExpedition2/blob/v2.0.3/crates/core/tests/fixtures/ocr-cases.json) (MIT) were used to test row alignment. Live gameplay accuracy remains unverified.
 
 ## Price colours
 
-Open **Settings → Price colours** to adjust the loot filter-inspired bands for Ritual and Expedition. By default, labels turn red at 50 Exalted. At 1 Divine the label has a red background and at 5 Divine it has a white background. Divine thresholds take priority at the current exchange rate. Unknown prices appear in blue.
+**Auto** shows Exalted (Ex) below 1 Chaos, Chaos (C) below 1 Divine, and Divines (Div) above that. Use **Settings → Price colours and Auto thresholds** to adjust the switches. If the Chaos rate is missing, Vu uses Ex and Div. Upgrades from the previous Exalted default switch to Auto once. Choose a fixed currency under Settings if preferred.
+
+Vu uses poe.ninja exchange values for currencies and gems, and reference listings for uniques and tablets. A converted price does not guarantee a current offer. Verify valuable variants and rolls before trading.
+
+Open **Settings → Price colours and Auto thresholds** to adjust the loot filter-inspired bands for Ritual and Expedition. By default, labels turn red at 50 Exalted. At 1 Divine the label has a red background and at 5 Divine it has a white background. Divine thresholds take priority at the current exchange rate. Unknown prices appear in blue.
 
 ## Share a Ritual discovery
 
