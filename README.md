@@ -1,6 +1,6 @@
 # Vu Overlay
 
-Check estimated Ritual and Expedition reward prices in Path of Exile 2 on Windows 10 or 11 (64-bit).
+Check estimated Ritual and Expedition reward prices and Well of Souls modifier tiers in Path of Exile 2 on Windows 10 or 11 (64-bit).
 
 **[Download the latest installer](https://raw.githubusercontent.com/Huythvu/vu-overlay/downloads/Vu-Overlay-Setup.exe)** · [Portable ZIP](https://raw.githubusercontent.com/Huythvu/vu-overlay/downloads/Vu-Overlay-Portable.zip) · [Version history](https://github.com/Huythvu/vu-overlay/releases)
 
@@ -9,10 +9,16 @@ These links follow the newest published build. For an older version, use the ins
 ## Getting started
 
 1. Exit any running copy from the duck icon in the Windows notification area. Run the installer or extract the entire portable ZIP and open **Vu Overlay.exe**.
-2. Select **Home → Preview overlay** to try either simulated panel. Set your shortcut on **Home** and your league and display currency in **Settings**. Changes save automatically.
+2. Select **Home → Preview overlay** to try the simulated panels. Set your shortcut on **Home** and your league and display currency in **Settings**. Changes save automatically.
 3. Open Favours or Runeshape Combinations in windowed or borderless mode. Press **Ctrl + Shift + R** by default to scan once. Vu detects the open panel. In Ritual, hover over a detected reward to clear the view. To dismiss, press Esc or move off the rewards and press the shortcut again. Rescan after rerolling.
 
 The shortcut captures the active window, even outside the game. Images stay on your computer. The app requests PoE 2 prices from poe.ninja and icons from assets.poe.ninja and web.poecdn.com.
+
+## Abyss · Well of Souls (experimental)
+
+Open **Mechanics → Abyss → Preview Abyss** for a simulated reveal. With three English choices visible, use your normal shortcut. Press Esc or the shortcut again to dismiss. Matching runs locally. If Auto shows `?`, try selecting the item type. Max means the highest numeric roll in its tier, including for penalties.
+
+[Versioned tier data](tiers/) refreshes at launch when update checks are enabled. You can also use **Refresh tiers**. The first release targets PoE 2 1.0. Live OCR and placement still need gameplay verification.
 
 ## Expedition
 
