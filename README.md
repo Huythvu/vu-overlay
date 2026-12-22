@@ -1,6 +1,6 @@
 # Vu Overlay
 
-Check estimated Ritual reward prices in Path of Exile 2 on Windows 10 or 11 (64-bit).
+Check estimated Ritual and Expedition reward prices in Path of Exile 2 on Windows 10 or 11 (64-bit).
 
 **[Download the latest installer](https://raw.githubusercontent.com/Huythvu/vu-overlay/downloads/Vu-Overlay-Setup.exe)** · [Portable ZIP](https://raw.githubusercontent.com/Huythvu/vu-overlay/downloads/Vu-Overlay-Portable.zip) · [Version history](https://github.com/Huythvu/vu-overlay/releases)
 
@@ -9,16 +9,24 @@ These links follow the newest published build. For an older version, use the ins
 ## Getting started
 
 1. Exit any running copy from the duck icon in the Windows notification area. Run the installer or extract the entire portable ZIP and open **Vu Overlay.exe**.
-2. Select **Home → Preview overlay** to try a simulated reward grid. Check your league in **Settings** and your shortcut in **Ritual**. Changes save automatically.
-3. Open Favours in windowed or borderless mode. Press **Ctrl + Shift + R** by default to scan once. Hover over a detected reward to clear the view. To dismiss, press Esc or move off the rewards and press the shortcut again. Rescan after rerolling.
+2. Select **Home → Preview overlay** to try either simulated panel. Set your shortcut on **Home** and your league and display currency in **Settings**. Changes save automatically.
+3. Open Favours or Runeshape Combinations in windowed or borderless mode. Press **Ctrl + Shift + R** by default to scan once. Vu detects the open panel. In Ritual, hover over a detected reward to clear the view. To dismiss, press Esc or move off the rewards and press the shortcut again. Rescan after rerolling.
 
 The shortcut captures the active window, even outside the game. Images stay on your computer. The app requests PoE 2 prices from poe.ninja and icons from assets.poe.ninja and web.poecdn.com.
 
-## Share a discovery
+## Expedition
 
-Hover over a **?** until its tooltip appears. Press the scan shortcut again to try a local Windows OCR lookup. A single exact English market name updates the unit estimate in place. Move the pointer away to see the result. If the name is unclear, Vu opens manual search. To publish successful tooltip identifications automatically, turn on **Ritual → Auto-share identified rewards**. This is off by default.
+Expand **Mechanics → Expedition** to choose stack totals or unit prices and highlight the highest estimate. Use **Preview Expedition** to try the layout without opening the game. The preview uses simulated text positions.
 
-For manual lookup, point at a scanned reward and press **Ctrl + Shift + D**. Change this shortcut or turn off quick lookup under **Ritual → Advanced**. Type the item name or paste copied item text, then select the correct market entry. **Save and share** makes it public without sign-in or review. **Save locally** keeps it on your PC.
+With Runeshape Combinations visible, use the same shortcut as Ritual. Windows OCR reads English reward text locally. Keep the title visible for best results. `?` indicates an uncertain match, and unreadable rows may be missed. Verify counts and levels. Press Esc or the shortcut to dismiss, then scan again after scrolling.
+
+The [PathOfExpedition2 OCR examples](https://github.com/iulicafarafrica/PathOfExpedition2/blob/v2.0.3/crates/core/tests/fixtures/ocr-cases.json) (MIT) were used to test row alignment. Live gameplay accuracy remains unverified.
+
+## Share a Ritual discovery
+
+Hover over a **?** until its tooltip appears. Press the scan shortcut again to try a local Windows OCR lookup. A single exact English market name updates the unit estimate in place. Move the pointer away to see the result. If the name is unclear, Vu opens manual search. To publish successful tooltip identifications automatically, turn on **Mechanics → Ritual → Auto-share identified rewards**. This is off by default.
+
+For manual lookup, point at a scanned reward and press **Ctrl + Shift + D**. Change this shortcut or turn off quick lookup under **Mechanics → Ritual → Advanced**. Type the item name or paste copied item text, then select the correct market entry. **Save and share** makes it public without sign-in or review. **Save locally** keeps it on your PC.
 
 - The [submission service](https://vu-ritual-library.glovedjive16.chatgpt.site/) accepts supported catalog IDs and visual fingerprints. No clipboard text, prices or screenshots are submitted. An hourly IP-derived key limits submissions.
 - Vu checks the live feed every five minutes and uses the [GitHub library](library/) as a backup. Use **Settings → Library → Sync now** for a manual refresh. Disable community matching in **Settings** to use your own discoveries only.
@@ -27,7 +35,7 @@ For manual lookup, point at a scanned reward and press **Ctrl + Shift + D**. Cha
 
 ## Updates
 
-On v0.6, click **Check for updates**. If prompted to view the release, choose **Later** to stay in Vu. Click **Update & Restart** and confirm. For older versions, exit from the tray before installing manually. From v0.6 onward, **Update & Restart** checks the SHA-256 checksum against the same release commit before launching an update. Portable updates start a new copy beside the old folder. Use the new copy going forward. Preferences and discoveries stay in your Windows profile.
+On v0.6 or later, click **Check for updates**. If prompted to view the release, choose **Later** to stay in Vu. Click **Update & Restart** and confirm. For older versions, exit from the tray before installing manually. From v0.6 onward, **Update & Restart** checks the SHA-256 checksum against the same release commit before launching an update. Portable updates start a new copy beside the old folder. Use the new copy going forward. Preferences and discoveries stay in your Windows profile.
 
 ## What can Vu identify?
 
