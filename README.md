@@ -16,13 +16,13 @@ The shortcut captures the active window, even outside the game. Images stay on y
 
 ## Abyss · Well of Souls (experimental)
 
-Open **Mechanics → Abyss → Preview Abyss** for a simulated reveal. With three English choices visible, use your normal shortcut. Press Esc or the shortcut again to dismiss. Matching runs locally. If Auto shows `?`, try selecting the item type. Max means the highest numeric roll in its tier, including for penalties.
+Open **Mechanics → Abyss → Preview overlay** for a simulated reveal. With three English choices visible, use your normal shortcut. Press Esc or the shortcut again to dismiss. Matching runs locally. If Auto shows `?`, try selecting the item type. Max means the highest numeric roll in its tier, including for penalties.
 
-[Versioned tier data](tiers/) refreshes at launch when update checks are enabled. You can also use **Refresh tiers**. The first release targets PoE 2 1.0. Live OCR and placement still need gameplay verification.
+[Versioned tier data](tiers/) refreshes at launch when update checks are enabled. You can also use **Refresh data**. The first release targets PoE 2 1.0. Live OCR and placement still need gameplay verification.
 
 ## Expedition
 
-Select **Mechanics → Expedition** to choose stack totals or unit prices and highlight the highest estimate. Use **Preview Expedition** to try the layout without opening the game. The preview uses simulated text positions.
+Select **Mechanics → Expedition** to choose stack totals or unit prices and highlight the highest estimate. Use **Preview overlay** to try the layout without opening the game. The preview uses simulated text positions.
 
 With Runeshape Combinations visible, use the same shortcut as Ritual. Windows OCR reads English reward text locally. Keep the title visible for best results. `?` indicates an uncertain match, and unreadable rows may be missed. Verify counts and levels. Left-click outside the panel or on its close button to dismiss prices. Esc and the shortcut still work. Rescan after scrolling. If OCR misses the title, Vu checks for right-aligned stacks and retries unclear rows from the same capture.
 
@@ -51,6 +51,8 @@ For manual lookup, point at a scanned reward and press **Ctrl + Shift + D**. Cha
 - Contributions are public, including in Git history. Forgetting a local record leaves shared copies intact. The repository owner can exclude an item by adding its `id:fp` string from [items.json](library/items.json) to [blocked.json](library/blocked.json), or exclude every match for that fingerprint by adding just the `fp` string. The block applies on the next successful sync after GitHub updates its cache.
 
 ## Updates
+
+**What’s new** shows one short summary per release and marks updates since your last launch. Closing with X keeps Vu in the tray. Minimize keeps the window on the taskbar.
 
 On v0.6 or later, click **Check for updates**. If prompted to view the release, choose **Later** to stay in Vu. Click **Update & Restart** and confirm. For older versions, exit from the tray before installing manually. From v0.6 onward, **Update & Restart** checks the SHA-256 checksum against the same release commit before launching an update. Portable updates start a new copy beside the old folder. Use the new copy going forward. Preferences and discoveries stay in your Windows profile.
 
